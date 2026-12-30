@@ -65,7 +65,8 @@ details p{font-size:16px;margin:12px 0}
 html:has(#walk[open]),body:has(#walk[open]){overscroll-behavior:none;touch-action:none}
 @media(min-width:981px) and (max-width:1120px){nav{gap:16px}.tools{gap:12px}.bar{font-size:14px}}
 @media(max-width:720px){
-.time{font-size:10px;letter-spacing:.06em;bottom:calc(3.5svh + 14px)}
+.time{font-size:10px;letter-spacing:.06em;bottom:3.5svh;line-height:21px}
+.time .status:not(:empty){display:block;margin-left:0}
 .atmos i{background-size:120% 127%;background-position:center bottom}
 .pass{padding:7%;max-width:400px}
 .pass b{font-size:6vw}

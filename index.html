@@ -9,7 +9,7 @@
 <link rel="preload" href="night.webp" as="image">
 <link rel="stylesheet" href="home.css">
 <script>if(location.hash==='#club')location.replace('tour.html'+location.search+'#club')</script>
-<link rel="stylesheet" href="club.css"></head>
+<link rel="stylesheet" href="club.css?v=hours"></head>
 <body>
 <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
@@ -61,11 +61,11 @@
 <details><summary data-es="¿Cómo me preinscribo?">How do I pre-register?</summary><p data-es="Pulsa Preinscripción para abrir Doob o escanea el código QR con otro dispositivo. Crea tu perfil y añade Oxygreen con el código OXYGRN.">Tap Pre-register to open Doob or scan the QR with another device. Create your profile and add Oxygreen using the code OXYGRN.</p><button class="text register" data-es="Abrir invitación">Open invitation</button></details>
 <details><summary data-es="¿La preinscripción confirma mi membresía?">Does pre-registration confirm membership?</summary><p data-es="El código de Doob sirve para la preinscripción. Para confirmar tu membresía y las condiciones de acceso, contacta con el club antes de venir.">The Doob code is for pre-registration. Contact the club before visiting to confirm your membership and entry arrangements.</p></details>
 <details><summary data-es="¿Qué documento de identidad necesito?">Which ID should I bring?</summary><p data-es="Llama al club antes de venir para confirmar la edad mínima y los documentos que se aceptan.">Call the club before your visit to check the minimum age and which forms of ID are accepted.</p><a class="text" href="tel:+34627078434">+34 627 07 84 34</a></details>
-<details><summary data-es="¿Cuál es el horario de hoy?">What are today’s hours?</summary><p id="hours" data-es="Llama al club para confirmar el horario de hoy.">Call the club to confirm today’s opening hours.</p><a class="text" href="tel:+34627078434">+34 627 07 84 34</a></details>
+<details><summary data-es="¿Cuál es el horario del club?">What are the opening hours?</summary><p id="hours" data-es="Todos los días de 12:00 a 24:00, hora de Marbella.">Every day from 12:00 to 24:00, Marbella time.</p><a class="text" href="tel:+34627078434">+34 627 07 84 34</a></details>
 </div></section>
 <section id="location" class="wrap split">
 <div><small data-es="Ubicación">Location</small><h2 data-es="Cómo llegar">Find us</h2><p>Calle el Califa, 5, Local 6<br>Nueva Andalucía, 29660 Marbella, Málaga</p>
-<a class="text" href="tel:+34627078434"><svg><use href="#phone"/></svg>+34 627 07 84 34</a><div class="local">Marbella &nbsp; / &nbsp; <time></time><span class="status"></span></div><a class="btn secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Oxygreen%2C+Calle+el+Califa+5+Local+6%2C+29660+Marbella+Spain" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span data-es="Abrir en Google Maps">Get directions</span></a></div><div id="map" aria-label="Oxygreen, Marbella"></div>
+<a class="text" href="tel:+34627078434"><svg><use href="#phone"/></svg>+34 627 07 84 34</a><div class="local"><div data-es="Todos los días · 12:00 – 24:00">Daily · 12:00 – 24:00</div><br>Marbella &nbsp; / &nbsp; <time></time><span class="status"></span></div><a class="btn secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Oxygreen%2C+Calle+el+Califa+5+Local+6%2C+29660+Marbella+Spain" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span data-es="Abrir en Google Maps">Get directions</span></a></div><div id="map" aria-label="Oxygreen, Marbella"></div>
 </section></main>
 <footer class="wrap">© Oxygreen Social Club <a href="#home" data-es="Volver arriba">Back to top</a></footer>
 <dialog id="photo"><button class="close" aria-label="Close">×</button><div class="stage"><img alt=""></div><div class="controls"><button id="prev" aria-label="Previous"><svg><use href="#arrow"/></svg></button><span aria-live="polite"></span><button id="next" aria-label="Next"><svg><use href="#arrow"/></svg></button></div></dialog>
@@ -81,5 +81,5 @@
 <button id="inviteCopy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H3V3h13v2"/></svg><span aria-live="polite">Copy</span></button></div>
 <a href="https://doobsystem.com/app/OXYGRN-50" target="_blank" rel="noopener noreferrer"><span data-es="Abrir en Doob">Open in Doob</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 </dialog>
-<script src="home.js"></script><script src="club.js"></script>
+<script src="home.js"></script><script src="club.js?v=hours"></script>
 </body></html>

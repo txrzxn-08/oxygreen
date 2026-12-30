@@ -1,15 +1,10 @@
-// Monday through Sunday, in Marbella local time. null means unconfirmed.
-const weeklyHours=null, whatsapp=null
-const madrid=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit',hourCycle:'h23',weekday:'short'})
+const whatsapp=null
+const madrid=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
 function clock(){
- const [day,now]=madrid.format(new Date()).split(' ')
+ const now=madrid.format(new Date())
  all('time').forEach(t=>t.textContent=now)
- if(!weeklyHours)return
- const i=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(day.replace(',',''))
- const today=weeklyHours[i],yesterday=weeklyHours[(i+6)%7]
- const open=today.some(([a,b])=>now>=a&&(a>b||now<b))||yesterday.some(([a,b])=>a>b&&now<b)
+ const open=now>='12:00' && now<'24:00'
  all('.status').forEach(s=>{s.textContent=open?(es?'Abierto':'Open'):(es?'Cerrado':'Closed');s.classList.toggle('open',open)})
- $('#hours').textContent=today.map(pair=>pair.join(' – ')).join(' / ')||(es?'Cerrado':'Closed')
 }
 clock();setInterval(clock,10000)
 lang.addEventListener('click',clock)
