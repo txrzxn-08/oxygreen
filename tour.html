@@ -799,10 +799,11 @@ function syncRoute(){
  goal=location.hash==='#club'?1:0
  previous=performance.now();setInfo(false);if(goal)stand(0,true)
  leave.hidden=!goal;$('.mark').hidden=!!goal
+ if(goal&&parent!==window)parent.postMessage('inClub',location.origin==='null'?'*':location.origin)
  if(still||motion.matches)draw()
 }
 visit.onclick=()=>{if(pending)return;focusNext=true;if(location.hash!=='#club')history.pushState({club:true},'','#club');syncRoute();leave.focus({preventScroll:true})}
-leave.onclick=()=>location.replace('index.html#gallery')
+leave.onclick=()=>{if(parent!==window)parent.postMessage('exitClub',location.origin==='null'?'*':location.origin);else location.replace('index.html#gallery')}
 window.addEventListener('popstate',()=>{focusNext=true;syncRoute()})
 window.addEventListener('hashchange',syncRoute)
 window.addEventListener('keydown',e=>{if(e.key==='Escape'&&goal){if(showInfo)setInfo(false);else if(sitting)rise();else leave.click()}})
